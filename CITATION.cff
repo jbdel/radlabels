@@ -17,7 +17,7 @@ authors:
     given-names: "Harris"
   - family-names: "Siddiqui"
     given-names: "Khan"
-repository-code: "https://github.com/hopprai/radlabels"
+repository-code: "https://github.com/jbdel/radlabels"
 url: "https://arxiv.org/abs/2607.06597"
 preferred-citation:
   type: article

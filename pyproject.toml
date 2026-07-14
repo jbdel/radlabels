@@ -27,9 +27,9 @@ dev = ["pytest>=7", "ruff>=0.5"]
 radlabels = "radlabels.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/hopprai/radlabels"
-Repository = "https://github.com/hopprai/radlabels"
-Issues = "https://github.com/hopprai/radlabels/issues"
+Homepage = "https://github.com/jbdel/radlabels"
+Repository = "https://github.com/jbdel/radlabels"
+Issues = "https://github.com/jbdel/radlabels/issues"
 Paper = "https://arxiv.org/abs/2607.06597"
 
 [tool.pytest.ini_options]
